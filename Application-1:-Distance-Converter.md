@@ -62,3 +62,5 @@ This App allows the user to convert distances measured in one unit of distance i
 | 03 | Invalid number | choice = "miles" | Error Message | please type in a number | |
 
 ## 7. Evaluation
+1. The app is capable of converting the different units accurately by the precision of two decimals.
+
