@@ -62,6 +62,3 @@ This App allows the user to convert distances measured in one unit of distance i
 | 03 | Invalid number | choice = "miles" | Error Message | please type in a number | |
 
 ## 7. Evaluation
-1. There are limitations because of the decimal places and it can be rectified by more unit testings.
-2. The web app can also have a graphic view as it will help visualise the data.
-3. The Bmi application can have more options for the different ethnicities as their limitations.
