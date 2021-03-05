@@ -18,5 +18,7 @@ For most adults, BMI gives a good estimate of their weight-related health risks.
 ![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/Bmi-web.png)
 
 ## Evaluation
-
-
+1. the console application is capable of calculating the Bmi by the precision of one decimal place.
+2. It can be more accurate if there were more real numbers.
+3. There are limitations that can not precisely calculate because of ethnicity and there are a lot more factors involved.
+4. The algorithms can be added to minimise the limitations. 
