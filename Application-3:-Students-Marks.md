@@ -30,5 +30,28 @@ The UML diagram of the class
 ## 5. Web App Screen Shots 
 ## 6. Testing: Black Box 
 ### 6(a). Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Student id | id = 28 | 28 | 28 | ok |
+| 02 | student id | id = 59| 59 |  59|ok |
+| 03 | Student id | 60 | 60 | 60  | ok|
+| 04 | Student Name | Name = "Yamin Hassan" | "Yamin Hassan" | "Yamin Hassan"| ok |
+| 05 | Student Name | Name = "John Pine" | "John Pine" |  "John Pine"| ok|
+| 06 | Student Name  | Name = "Johny Bravo"| "Johny Bravo" | "Johny Bravo" | ok|
+| 07 | Student Mark | Mark = 58 |  58 | 58| ok|
+| 08 | Student Mark | Mark = 55 | 55 | 55 | ok|
+| 09 | Student Mark | Mark =85 | 85|85  | ok|
+| 10 | Studennt Grade| Grade = C | C | C | ok|
+| 11 | Studennt Grade | Grade = C | Grade = C | Grade = C | ok|
+| 12 | Studennt Grade | Grade = A | Grade = A| Grade = A|ok |
 ### 6(b). Invalid Data
-## 7. Evaluatio
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Please enter a number | please type in a number | | 
+| 02 | Invalid Choice | choice = 5 | Error Message | please type in a number |please type in a number |
+| 03 | Invalid choice | choice = 1 | Error Message | please type in a number | please type in a number|
+| 03 | Duplicate data | id = 28 | Error Message | please enter unique Id | The program identifies the duplicate entry|
+
+## 7. Evaluation
+1. The Application potentially can add more Classes and form a real-life interaction.
+2. 
