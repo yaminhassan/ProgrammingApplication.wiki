@@ -61,7 +61,7 @@ The UML diagram of the class
 |:---:|-----|------|------|------|------|
 | 01 | Invalid choice | choice = 7 | Error Message| Please enter a from the choice below | The choice is 1 to 4 | 
 | 02 | Invalid Choice | choice = 5 | Error Message | Please enter a from the choice below | The choice is 1 to 4 | 
-| 03 | Invalid choice | choice = 1 | Error Message |Please enter a from the choice below | The choice is 1 to 4 | 
+| 03 | Invalid choice | choice = 10 | Error Message |Please enter a from the choice below | The choice is 1 to 4 | 
 | 03 | Duplicate data | id = 28 | Error Message | please enter unique Id | The program identifies the duplicate entry|
 
 ## 7. Evaluation
