@@ -53,6 +53,24 @@ ________________________________________________________________________________
 ![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/Critaria_No___9_UnLike_Photo(4-4).png)
 
 ## 4. Unit Testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Message Post | Author: Yamin Hassan, Message: " The greatest glory..." | Message Post added | Message Post added | The post generate auto-generated id and add the message post |
+| 02 | Add Photo Post  | Author: James John, File Name: image.jpg, Caption: My first photo| Photo Post added |  Photo Post added|The photo post added to the list |
+| 03 | Display All Posts | Input: 5 | All 20 Posts Display | All 20 Posts displayed on the screen | Successful|
+| 04 | Display by UserName | Input : 3 | Display Post by Author | Displayed all authors with ids  | Successful|
+| 05 | Display by Date | Input: 2 | Display Posts by Time | Displayed all Posted by date  | Successful|
+| 06 | Find Message Post By Id | Input: 11, Input Id = 1 | Find the Id | Find Id and displayed on-screen  | Sucessful|
+| 06(a) | Find Photo Post By Id | Input: 11, Input Id = 10  | Find the id| Find the id 10 and Displayed on screen  | Sucessful|
+| 07 | Remove Message Post  | Input: 4, Input Id = 1  | Remove id 1 from the list  | Id 1 Removed from the list  | Successful|
+| 07(a) | Remove Photo Post  | Input: 4, Input Id = 10  | Remove id 10 from the list  | Id 10 Removed from the list  | Successful|
+| 08 | Comment on the Message Post | Input: 1, Input Id = 2, Input = It is my first comment.. | Post comment on post | The comment Posted on the post  | Successful|
+| 08(a) | Comment on the Photo Post | Input: 1, Input Id = 15, Input = Nice Photo! | Post comment on post | The comment Posted on the post  | Successful|
+| 09 | Like the Message Post | Input: 9 input id = 2 | Liked the id 2 | Id 2 liked   | Successful|
+| 09(a) | UnLike the Message Post | Input: 10 input id = 2 | UnLiked the id 2 | Id 2 Unliked   | Successful|
+| 09(b)| Like the Message Post | Input: 9 input id = 15 | Liked the id 15 | Id 15 liked   | Successful|
+| 09(c) | UnLike the Message Post | Input: 10 input id = 15 | UnLiked the id 15 | Id 15 Unliked   | Successful|
+
 ## 5. Web App Screen Shots 
 ## 6. Testing: Black Box 
 ### 6(a). Valid Data
