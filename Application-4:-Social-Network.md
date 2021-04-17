@@ -2,6 +2,7 @@
 _________________________________________________________________________________________________________________________________________________________
 
 ## 1. UML Activity Diagram
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/SocialMedia_Activity_Uml.png)
 
 ## 2. UML Class Diagram
 ## 3. Console Testing: Screen Shots
