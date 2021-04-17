@@ -5,6 +5,7 @@ ________________________________________________________________________________
 ![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/SocialMedia_Activity_Uml.png)
 
 ## 2. UML Class Diagram
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/SocialMedia_UML.png)
 ## 3. Console Testing: Screen Shots
 ### 3.1 Criteria No 1: Add message To the List
 ![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/Critaria_No_1_Add%20Message%20Post.png)
