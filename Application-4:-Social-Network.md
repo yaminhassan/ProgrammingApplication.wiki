@@ -58,6 +58,16 @@ ________________________________________________________________________________
 
 
 ## 5. Web App Screen Shots 
+### Home Page
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/WebPage-Home.png)
+### Create Photo Post
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/WebPage-Create_Photopost.png)
+### Display all posts
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/All-Posts.png)
+### Create Message Post
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/WebPage-Post_Messagepost.png)
+### Delete Posts
+![](https://github.com/yaminhassan/ProgrammingApplication/blob/master/ConsoleAppProject/Images/SocialMedia-Application/WebPage-Delete_Post.png)
 ## 6. Testing: Black Box 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -77,5 +87,12 @@ ________________________________________________________________________________
 | 09(b)| Like the Message Post | Input: 9 input id = 15 | Liked the id 15 | Id 15 liked   | Successful|
 | 09(c) | UnLike the Message Post | Input: 10 input id = 15 | UnLiked the id 15 | Id 15 Unliked   | Successful|
 ### 6(a). Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Message Post | Author: Yamin Hassan, Message: " The greatest glory..." | Message Post added | Message Post added | The post generate auto-generated id and add the message post |
+| 02 | Add Photo Post  | Author: James John, File Name: image.jpg, Caption: My first photo| Photo Post added |  Photo Post added|The photo post added to the list |
 ### 6(b). Invalid Data
-## 7. Evaluatio
+| 02 | Choose Menu  | 15| Error Message |  Please select from one of the options above| un successful |
+## 7. Evaluation
+a. The application is a prototype, and potentially can be extended to a full-scale website.
+
